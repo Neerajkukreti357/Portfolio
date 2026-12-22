@@ -145,7 +145,7 @@ export type Experience = {
   company: string;
   period: string;
   location: string;
-  description: string;
+  focus: string;
   highlights: string[];
   tags: string[];
 };
@@ -153,44 +153,30 @@ export type Experience = {
 export const experiences: Experience[] = [
   {
     id: 'e1',
-    role: 'Senior Front-End Engineer',
-    company: 'Vertex Studio',
-    period: '2023 — Present',
-    location: 'San Francisco, CA',
-    description: 'Leading the front-end practice for a creative digital agency serving startups and Fortune 500 brands.',
+    role: 'Software Engineer',
+    company: 'Deftsoft',
+    period: 'Jun-2024 to Jan-2026',
+    location: 'Mohali, Punjab – 160062',
+    focus: 'Web & Mobile App Development',
     highlights: [
-      'Architected a motion design system used across 30+ client projects',
-      'Cut average page load times by 40% with code-splitting and image pipelines',
-      'Mentored 4 junior developers on React, GSAP and accessibility',
+      'Developed web applications using React.js and Next.js',
+      'Built mobile applications with React Native, using React Navigation for screen flows',
+      'Created responsive, reusable UI components with Tailwind CSS and Ant Design',
     ],
-    tags: ['React', 'Next.js', 'GSAP', 'Three.js'],
+    tags: ['React.js', 'Next.js', 'React Native', 'Tailwind CSS', 'Ant Design', 'React Navigation'],
   },
   {
     id: 'e2',
     role: 'Front-End Developer',
-    company: 'Lattice Labs',
-    period: '2021 — 2023',
-    location: 'Remote',
-    description: 'Built and maintained a design-system-driven product UI for a B2B SaaS analytics platform.',
+    company: 'Unify Tech Solution',
+    period: 'Feb-2026 to Aug-2026',
+    location: 'Mohali, Punjab – 160062',
+    focus: 'AI Chatbot Integration & Next.js Development',
     highlights: [
-      'Shipped a component library adopted by 6 product teams',
-      'Implemented real-time data visualizations with D3 and WebSocket',
-      'Drove a design-to-code workflow that halved handoff time',
+      'Integrated an AI chatbot into a Next.js application',
+      'Built the user interface with reusable shadcn/ui components',
+      'Managed API data fetching and caching with TanStack Query',
     ],
-    tags: ['React', 'TypeScript', 'D3.js', 'Storybook'],
-  },
-  {
-    id: 'e3',
-    role: 'UI Developer',
-    company: 'Brightwave Agency',
-    period: '2019 — 2021',
-    location: 'New York, NY',
-    description: 'Crafted marketing sites and interactive landing experiences for high-growth tech clients.',
-    highlights: [
-      'Delivered 20+ pixel-perfect marketing pages with scroll-driven animation',
-      'Built reusable animation primitives in Framer Motion',
-      'Collaborated closely with designers in a tight feedback loop',
-    ],
-    tags: ['JavaScript', 'Framer Motion', 'Tailwind', 'Vite'],
+    tags: ['Next.js', 'React Native','shadcn/ui', 'TanStack Query', 'AI Chatbot'],
   },
 ];

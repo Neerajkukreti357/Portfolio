@@ -57,7 +57,7 @@ export function TimelineItem({
 
         {/* Description */}
         <p className="mt-3 text-sm leading-relaxed text-timeline-muted">
-          {item.description}
+          {item.focus}
         </p>
 
         {/* Highlights */}

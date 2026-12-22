@@ -29,8 +29,8 @@ export function Experience() {
           </div>
 
           <p className="max-w-sm text-sm text-muted-foreground">
-            Seven years of shipping production front-ends across agencies,
-            SaaS and client work.
+            Two years of building production web and mobile front-ends
+            with React, Next.js and React Native.
           </p>
         </div>
 
