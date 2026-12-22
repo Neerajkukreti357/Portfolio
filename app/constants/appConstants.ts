@@ -35,7 +35,7 @@ export const codeLines: { t: string; c: string }[] = [
   { t: "const dev = {", c: "text-violet-300" },
   { t: '  name: "Neeraj Kukreti",', c: "text-foreground" },
   { t: '  role: "Software Developer",', c: "text-foreground" },
-  { t: '  stack: [MERN Stack,React Native,Next.js],', c: "text-foreground" },
+  { t: '  stack: [React.js,React Native,Next.js],', c: "text-foreground" },
   { t: '  passion: "problem-solving",', c: "text-cyan-300" },
   { t: "  available: true,", c: "text-emerald-300" },
   { t: "};", c: "text-violet-300" },
