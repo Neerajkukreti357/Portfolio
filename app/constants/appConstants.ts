@@ -45,63 +45,61 @@ export type Project = {
   id: string;
   title: string;
   category: string;
-  year: string;
+  year?: string;
   description: string;
   tags: string[];
   gradient: string;
   pattern: string;
-  liveUrl: string;
-  githubUrl: string;
+  liveUrl?: string;
+  githubUrl?: string;
+  img:string
 };
 
 export const projects: Project[] = [
   {
     id: 'p1',
-    title: 'Nebula Analytics',
-    category: 'Dashboard',
-    year: '2026',
-    description: 'A real-time analytics dashboard with live charts, custom filters and a command palette.',
-    tags: ['React', 'D3.js', 'WebSocket', 'Tailwind'],
+    title: 'Kinnora',
+    category: 'Streaming Platform',
+    description: 'A movie and web series platform with trailer feeds, real-time community chat, multi-audio and subtitle uploads via Mux, and Stripe subscriptions.',
+    tags: ['React.js', 'TanStack Query', 'WebSocket', 'Mux', 'Stripe'],
     gradient: 'from-violet-600 via-fuchsia-500 to-cyan-400',
     pattern: 'radial',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: 'https://user.kinoora.com/',
+    img:'/img/Screenshot 2026-12-22 at 3.04.50 PM.png'
   },
   {
     id: 'p2',
-    title: 'Lumen Commerce',
-    category: 'E-Commerce',
-    year: '2025',
-    description: 'A headless storefront with buttery transitions, cart animations and instant search.',
-    tags: ['Next.js', 'Stripe', 'GSAP', 'TS'],
+    title: 'Skill Collab',
+    category: 'Social Network',
+    description: 'A professional networking platform with a home feed, posts, groups and messaging, Google and Facebook login, and push notifications.',
+    tags: ['React.js', 'Redux-Saga', 'Firebase', 'FCM'],
     gradient: 'from-cyan-400 via-sky-500 to-indigo-500',
     pattern: 'rings',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: 'https://app.skillcollab.com/',
+    img:'/img/Screenshot 2026-12-22 at 3.22.04 PM.png'
+
   },
   {
     id: 'p3',
-    title: 'Pulse Music',
-    category: 'Media',
-    year: '2025',
-    description: 'An immersive web music player with 3D visualizer and gesture-driven navigation.',
-    tags: ['React', 'Three.js', 'WebAudio', 'Framer'],
-    gradient: 'from-rose-500 via-violet-600 to-cyan-400',
-    pattern: 'waves',
-    liveUrl: '#',
-    githubUrl: '#',
+    title: 'Smart DMS',
+    category: 'Donation Management',
+    description: 'Super admin and organization panels, a donation landing page and a member web app, covering donations, refunds, events and merchandise.',
+    tags: ['React.js', 'Stripe'],
+    gradient: 'from-emerald-400 via-cyan-400 to-violet-500',
+    pattern: 'grid',
+    liveUrl: 'https://orglanding.karobari.us/',
+    img:'/img/Screenshot 2026-12-22 at 3.09.31 PM.png'
   },
   {
     id: 'p4',
-    title: 'Atlas Docs',
-    category: 'Developer Tool',
-    year: '2024',
-    description: 'A documentation platform with AI-assisted search, live code blocks and dark theming.',
-    tags: ['Next.js', 'MDX', 'Shiki', 'Postgres'],
-    gradient: 'from-emerald-400 via-cyan-400 to-violet-500',
-    pattern: 'grid',
-    liveUrl: '#',
-    githubUrl: '#',
+    title: 'Duck',
+    category: 'Business Network',
+    description: 'A business networking platform to showcase profiles and services, with real-time audio and video calling integrated into chat.',
+    tags: ['Real-time Chat', 'Audio Calling', 'Video Calling'],
+    gradient: 'from-rose-500 via-violet-600 to-cyan-400',
+    pattern: 'waves',
+    liveUrl: 'https://user.katmw.com/',
+    img:"/img/project-placeholder.svg"
   },
 ];
 
