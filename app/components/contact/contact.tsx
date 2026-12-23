@@ -4,11 +4,9 @@ import { useState } from 'react';
 import {
   Send,
   Mail,
-  MapPin,
   CheckCircle2,
   Loader2,
   ArrowUpRight,
-  Clock,
   CircleDot,
 } from 'lucide-react';
 import { useReveal } from '@/app/hooks/useReveal';

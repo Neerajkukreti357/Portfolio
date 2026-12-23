@@ -114,7 +114,7 @@ export const skills: Skill[] = [
   { name: 'JavaScript', icon: 'Braces' },
   { name: 'React', icon: 'Atom' },
   { name: 'Next.js', icon: 'Triangle' },
-  { name: 'GSAP', icon: 'Zap' },
+  { name: 'React Native', icon: 'Smartphone'},
   { name: 'Tailwind', icon: 'Wind' },
   { name: 'Node.js', icon: 'Hexagon' },
 ];
@@ -132,7 +132,7 @@ export const MySkills: Skills[] = [
   { name: 'JavaScript', icon: 'Braces', level: 90 },
   { name: 'React', icon: 'Atom', level: 92 },
   { name: 'Next.js', icon: 'Triangle', level: 85 },
-  { name: 'GSAP', icon: 'Zap', level: 80 },
+  { name: 'React Native', icon: 'Smartphone', level: 80 },
   { name: 'Tailwind', icon: 'Wind', level: 95 },
   { name: 'Node.js', icon: 'Hexagon', level: 78 },
 ];
