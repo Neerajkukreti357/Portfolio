@@ -1,8 +1,8 @@
 export const links = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Projects', href: '#projects' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -35,7 +35,7 @@ export const codeLines: { t: string; c: string }[] = [
   { t: "const dev = {", c: "text-violet-300" },
   { t: '  name: "Neeraj Kukreti",', c: "text-foreground" },
   { t: '  role: "Software Developer",', c: "text-foreground" },
-  { t: '  stack: [MERN Stack,React Native,Next.js],', c: "text-foreground" },
+  { t: '  stack: [React.js,React Native,Next.js],', c: "text-foreground" },
   { t: '  passion: "problem-solving",', c: "text-cyan-300" },
   { t: "  available: true,", c: "text-emerald-300" },
   { t: "};", c: "text-violet-300" },
@@ -45,63 +45,61 @@ export type Project = {
   id: string;
   title: string;
   category: string;
-  year: string;
+  year?: string;
   description: string;
   tags: string[];
   gradient: string;
   pattern: string;
-  liveUrl: string;
-  githubUrl: string;
+  liveUrl?: string;
+  githubUrl?: string;
+  img:string
 };
 
 export const projects: Project[] = [
   {
     id: 'p1',
-    title: 'Nebula Analytics',
-    category: 'Dashboard',
-    year: '2026',
-    description: 'A real-time analytics dashboard with live charts, custom filters and a command palette.',
-    tags: ['React', 'D3.js', 'WebSocket', 'Tailwind'],
+    title: 'Kinnora',
+    category: 'Streaming Platform',
+    description: 'A movie and web series platform with trailer feeds, real-time community chat, multi-audio and subtitle uploads via Mux, and Stripe subscriptions.',
+    tags: ['React.js', 'TanStack Query', 'WebSocket', 'Mux', 'Stripe'],
     gradient: 'from-violet-600 via-fuchsia-500 to-cyan-400',
     pattern: 'radial',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: 'https://user.kinoora.com/',
+    img:'/img/Screenshot 2026-12-22 at 3.04.50 PM.png'
   },
   {
     id: 'p2',
-    title: 'Lumen Commerce',
-    category: 'E-Commerce',
-    year: '2025',
-    description: 'A headless storefront with buttery transitions, cart animations and instant search.',
-    tags: ['Next.js', 'Stripe', 'GSAP', 'TS'],
+    title: 'Skill Collab',
+    category: 'Social Network',
+    description: 'A professional networking platform with a home feed, posts, groups and messaging, Google and Facebook login, and push notifications.',
+    tags: ['React.js', 'Redux-Saga', 'Firebase', 'FCM'],
     gradient: 'from-cyan-400 via-sky-500 to-indigo-500',
     pattern: 'rings',
-    liveUrl: '#',
-    githubUrl: '#',
+    liveUrl: 'https://app.skillcollab.com/',
+    img:'/img/Screenshot 2026-12-22 at 3.22.04 PM.png'
+
   },
   {
     id: 'p3',
-    title: 'Pulse Music',
-    category: 'Media',
-    year: '2025',
-    description: 'An immersive web music player with 3D visualizer and gesture-driven navigation.',
-    tags: ['React', 'Three.js', 'WebAudio', 'Framer'],
-    gradient: 'from-rose-500 via-violet-600 to-cyan-400',
-    pattern: 'waves',
-    liveUrl: '#',
-    githubUrl: '#',
+    title: 'Smart DMS',
+    category: 'Donation Management',
+    description: 'Super admin and organization panels, a donation landing page and a member web app, covering donations, refunds, events and merchandise.',
+    tags: ['React.js', 'Stripe'],
+    gradient: 'from-emerald-400 via-cyan-400 to-violet-500',
+    pattern: 'grid',
+    liveUrl: 'https://orglanding.karobari.us/',
+    img:'/img/Screenshot 2026-12-22 at 3.09.31 PM.png'
   },
   {
     id: 'p4',
-    title: 'Atlas Docs',
-    category: 'Developer Tool',
-    year: '2024',
-    description: 'A documentation platform with AI-assisted search, live code blocks and dark theming.',
-    tags: ['Next.js', 'MDX', 'Shiki', 'Postgres'],
-    gradient: 'from-emerald-400 via-cyan-400 to-violet-500',
-    pattern: 'grid',
-    liveUrl: '#',
-    githubUrl: '#',
+    title: 'Duck',
+    category: 'Business Network',
+    description: 'A business networking platform to showcase profiles and services, with real-time audio and video calling integrated into chat.',
+    tags: ['Real-time Chat', 'Audio Calling', 'Video Calling'],
+    gradient: 'from-rose-500 via-violet-600 to-cyan-400',
+    pattern: 'waves',
+    liveUrl: 'https://user.katmw.com/',
+    img:"/img/project-placeholder.svg"
   },
 ];
 
@@ -116,7 +114,7 @@ export const skills: Skill[] = [
   { name: 'JavaScript', icon: 'Braces' },
   { name: 'React', icon: 'Atom' },
   { name: 'Next.js', icon: 'Triangle' },
-  { name: 'GSAP', icon: 'Zap' },
+  { name: 'React Native', icon: 'Smartphone'},
   { name: 'Tailwind', icon: 'Wind' },
   { name: 'Node.js', icon: 'Hexagon' },
 ];
@@ -134,7 +132,7 @@ export const MySkills: Skills[] = [
   { name: 'JavaScript', icon: 'Braces', level: 90 },
   { name: 'React', icon: 'Atom', level: 92 },
   { name: 'Next.js', icon: 'Triangle', level: 85 },
-  { name: 'GSAP', icon: 'Zap', level: 80 },
+  { name: 'React Native', icon: 'Smartphone', level: 80 },
   { name: 'Tailwind', icon: 'Wind', level: 95 },
   { name: 'Node.js', icon: 'Hexagon', level: 78 },
 ];
@@ -145,7 +143,7 @@ export type Experience = {
   company: string;
   period: string;
   location: string;
-  description: string;
+  focus: string;
   highlights: string[];
   tags: string[];
 };
@@ -153,44 +151,30 @@ export type Experience = {
 export const experiences: Experience[] = [
   {
     id: 'e1',
-    role: 'Senior Front-End Engineer',
-    company: 'Vertex Studio',
-    period: '2023 — Present',
-    location: 'San Francisco, CA',
-    description: 'Leading the front-end practice for a creative digital agency serving startups and Fortune 500 brands.',
+    role: 'Software Engineer',
+    company: 'Deftsoft',
+    period: 'Jun-2024 to Jan-2026',
+    location: 'Mohali, Punjab – 160062',
+    focus: 'Web & Mobile App Development',
     highlights: [
-      'Architected a motion design system used across 30+ client projects',
-      'Cut average page load times by 40% with code-splitting and image pipelines',
-      'Mentored 4 junior developers on React, GSAP and accessibility',
+      'Developed web applications using React.js and Next.js',
+      'Built mobile applications with React Native, using React Navigation for screen flows',
+      'Created responsive, reusable UI components with Tailwind CSS and Ant Design',
     ],
-    tags: ['React', 'Next.js', 'GSAP', 'Three.js'],
+    tags: ['React.js', 'Next.js', 'React Native', 'Tailwind CSS', 'Ant Design', 'React Navigation'],
   },
   {
     id: 'e2',
     role: 'Front-End Developer',
-    company: 'Lattice Labs',
-    period: '2021 — 2023',
-    location: 'Remote',
-    description: 'Built and maintained a design-system-driven product UI for a B2B SaaS analytics platform.',
+    company: 'Unify Tech Solution',
+    period: 'Feb-2026 to Aug-2026',
+    location: 'Mohali, Punjab – 160062',
+    focus: 'AI Chatbot Integration & Next.js Development',
     highlights: [
-      'Shipped a component library adopted by 6 product teams',
-      'Implemented real-time data visualizations with D3 and WebSocket',
-      'Drove a design-to-code workflow that halved handoff time',
+      'Integrated an AI chatbot into a Next.js application',
+      'Built the user interface with reusable shadcn/ui components',
+      'Managed API data fetching and caching with TanStack Query',
     ],
-    tags: ['React', 'TypeScript', 'D3.js', 'Storybook'],
-  },
-  {
-    id: 'e3',
-    role: 'UI Developer',
-    company: 'Brightwave Agency',
-    period: '2019 — 2021',
-    location: 'New York, NY',
-    description: 'Crafted marketing sites and interactive landing experiences for high-growth tech clients.',
-    highlights: [
-      'Delivered 20+ pixel-perfect marketing pages with scroll-driven animation',
-      'Built reusable animation primitives in Framer Motion',
-      'Collaborated closely with designers in a tight feedback loop',
-    ],
-    tags: ['JavaScript', 'Framer Motion', 'Tailwind', 'Vite'],
+    tags: ['Next.js', 'React Native','shadcn/ui', 'TanStack Query', 'AI Chatbot'],
   },
 ];
