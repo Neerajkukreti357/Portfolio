@@ -59,6 +59,19 @@
   --line-color: #705c9624;
   --line-hover-color: #705c964d;
   --track-bg: #705c961a;
+
+  /* Form */
+  --input-bg: #ffffff;
+  --input-border: #705c963d;
+  --input-placeholder: #73738a;
+  --input-focus-border: #0891b28c;
+  --input-focus-ring: #0891b221;
+  --on-accent: #ffffff;
+
+  /* Window dots */
+  --dot-red-color: #f43f5e;
+  --dot-yellow-color: #f59e0b;
+  --dot-green-color: #10b981;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -121,6 +134,19 @@
     --line-color: #ffffff1a;
     --line-hover-color: #ffffff26;
     --track-bg: #ffffff14;
+
+    /* Form */
+    --input-bg: #0a0a0fa6;
+    --input-border: #ffffff1a;
+    --input-placeholder: #ffffff66;
+    --input-focus-border: #22d3ee8c;
+    --input-focus-ring: #22d3ee21;
+    --on-accent: #0a0a0f;
+
+    /* Window dots */
+    --dot-red-color: #fb7185cc;
+    --dot-yellow-color: #fbbf24cc;
+    --dot-green-color: #34d399cc;
   }
 }
 
@@ -150,6 +176,10 @@
   --color-line: var(--line-color);
   --color-line-hover: var(--line-hover-color);
   --color-track: var(--track-bg);
+  --color-on-accent: var(--on-accent);
+  --color-dot-red: var(--dot-red-color);
+  --color-dot-yellow: var(--dot-yellow-color);
+  --color-dot-green: var(--dot-green-color);
 }
 
 body {
@@ -237,5 +267,22 @@ body {
 
   .scroll-dot {
     animation: scroll-dot 1.5s ease-in-out infinite;
+  }
+}
+
+@layer utilities {
+  .text-gradient-animated {
+    background: linear-gradient(110deg, var(--gradient-start), var(--gradient-end), var(--gradient-start));
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradient-shift 4s linear infinite;
+  }
+
+  @keyframes gradient-shift {
+    to {
+      background-position: -200% center;
+    }
   }
 }
