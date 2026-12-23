@@ -15,9 +15,9 @@ export function Footer() {
           {/* Brand */}
           <div>
             <a href="#home" className="text-2xl font-bold tracking-tight">
-              aria
+              Neeraj {" "}
               <span className="bg-linear-to-r from-(--gradient-start) to-(--gradient-end) bg-clip-text text-transparent">
-                .dev
+                Kukreti
               </span>
             </a>
 
@@ -79,7 +79,7 @@ export function Footer() {
             </div>
 
             <a
-              href="mailto:hello@aria.dev"
+              href="mailto:neeraj.kukreti0002@gmal.com"
               className="mt-6 block text-sm text-(--footer-muted) transition-colors hover:text-(--accent-cyan)"
             >
               neeraj.kukreti0002@gmal.com
