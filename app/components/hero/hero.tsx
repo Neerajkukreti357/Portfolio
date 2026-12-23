@@ -46,7 +46,7 @@ export function Hero() {
               size="lg"
               className="rounded-full px-7 py-3.5"
             >
-              <a href="/cv.pdf" download>
+              <a href="/res/resume.pdf" download>
                 Download CV
               </a>
             </Button>
