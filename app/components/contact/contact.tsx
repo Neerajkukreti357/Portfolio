@@ -147,8 +147,8 @@ export function Contact() {
                   />
                 </Field>
 
-                <div className="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5">
-                  <span className="font-mono text-[11px] text-muted-foreground">
+                <div className="flex flex-wrap items-center md:justify-between gap-4 border-t border-line pt-5 justify-end">
+                  <span className="font-mono text-[11px] text-muted-foreground hidden md:block">
                     {status === 'sent'
                       ? 'message sent — talk soon'
                       : status === 'sending'
